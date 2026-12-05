@@ -4,7 +4,7 @@
 Building scalable web applications, robust backend architectures, and exploring data analytics & algorithms.
 
 - 🔭 **Currently focusing on:** Full-Stack web apps (React, Spring Boot, Firebase) & Systems/Algorithms
-- 🌐 **Portfolio & Web:** [ingenierensoftware.com](https://ingenierensoftware.com)
+- 🌐 **Portfolio & Web:** [ingenierensoftware.com](https://2600.mx)
 - 💬 **Ask me about:** Java, Spring Boot, React, Python, Data Structures & Automated Testing
 - 📫 **How to reach me:** [GitHub Issues / Discussions](https://github.com/SprawlMonk) • [Portfolio Contact](https://ingenierensoftware.com)
 
