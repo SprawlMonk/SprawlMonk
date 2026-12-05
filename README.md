@@ -34,7 +34,7 @@ Building scalable web applications, robust backend architectures, and exploring 
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| [**ingenierensoftware.com**](https://github.com/SprawlMonk/ingenierensoftware.com) | Personal software engineering portfolio & project showcase | `React` `Vite` `Bootstrap` |
+| [**ingenierensoftware.com**](https://ingenierensoftware.com) | Personal software engineering portfolio & project showcase | `React` `Vite` `Bootstrap` |
 | [**delivery**](https://github.com/SprawlMonk/delivery) | Production-ready e-commerce store with Firestore, cart state, and MXN formatting | `React` `Vite` `Firestore` `Bootstrap` |
 | [**DataStructuresAndAlgorithms**](https://github.com/SprawlMonk/DataStructuresAndAlgorithms) | Core CS data structures with 100% JUnit 5 test coverage & clean Maven structure | `Java 17` `Maven` `JUnit 5` |
 | [**I-03-Systems**](https://github.com/SprawlMonk/I-03-Systems) | Agricultural IoT and heat-stress research landing portal | `HTML5` `CSS3` `JavaScript` |
