@@ -4,7 +4,7 @@
 I build web applications with React and Spring Boot, and I am doing a master's in engineering, where I work on machine learning with sensor time series.
 
 - 🔭 **Currently focusing on:** Full-Stack web apps (React, Spring Boot, Firebase) & Systems/Algorithms
-- 🌐 **Portfolio & Web:** [ingenierensoftware.com](https://github.com/SprawlMonk/ingenierensoftware.com)
+- 🌐 **Portfolio & Web:** [ingenieroensoftware.com](https://ingenieroensoftware.com)
 - 💬 **Ask me about:** Java, Spring Boot, React, Python, Data Structures & Automated Testing
 - 📫 **How to reach me:** [GitHub](https://github.com/SprawlMonk)
 
@@ -34,7 +34,7 @@ I build web applications with React and Spring Boot, and I am doing a master's i
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| [**ingenierensoftware.com**](https://github.com/SprawlMonk/ingenierensoftware.com) | My portfolio site | `React` `Vite` `Bootstrap` |
+| [**ingenieroensoftware.com**](https://github.com/SprawlMonk/ingenierensoftware.com) | My portfolio site | `React` `Vite` `Bootstrap` |
 | [**bienesRaices**](https://github.com/SprawlMonk/bienesRaices) | Real-estate management app with role-based access and JWT login | `Java 17` `Spring Boot` `Thymeleaf` `MariaDB` |
 | [**CalculadoraNumGrande**](https://github.com/SprawlMonk/CalculadoraNumGrande) | Calculator for integers of any size, with a GTK 3 interface (team project) | `C` `GTK 3` |
 | [**delivery**](https://github.com/SprawlMonk/delivery) | Online store with a Firestore catalogue, cart and validated checkout (React course final project) | `React` `Vite` `Firestore` `Bootstrap` |
